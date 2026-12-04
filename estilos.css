@@ -1,0 +1,97 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d6d1d1;
+    text-align: center;
+}
+
+/* Titulo */
+header {
+    background-color: black;
+    color: white;
+    padding: 15px;
+}
+
+header h1 {
+    font-size: 30px;
+}
+
+/* Menu */
+nav {
+    background-color: #333;
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #aaa;
+}
+
+/* Contenedor de coches */
+.coches {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    padding: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Tarjetas */
+.coche {
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+}
+
+.coche img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.coche h3 {
+    margin-top: 10px;
+    color: #333;
+    font-size: 16px;
+}
+
+/* Footer */
+footer {
+    background-color: black;
+    color: white;
+    padding: 12px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    font-weight: bold;
+     position: static;
+}
+
+/* Adaptacion para pantallas pequeñas */
+@media (max-width: 750px) {
+    .coches {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .coches {
+        grid-template-columns: 1fr;
+    }
+}
